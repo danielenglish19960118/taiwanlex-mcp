@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "taiwanlex-mcp"
+version = "1.0.0"
+description = "MCP server wrapping the TaiwanLex API for Taiwan Mandarin dictionary lookup, search and text audit"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+keywords = ["mcp", "model-context-protocol", "taiwanlex", "taiwan", "mandarin", "dictionary"]
+
+[project.urls]
+Homepage = "https://github.com/danielenglish19960118/taiwanlex-mcp"
+
+[project.scripts]
+taiwanlex-mcp = "taiwanlex_mcp:main"
+
+[tool.setuptools]
+py-modules = ["taiwanlex_mcp"]
